@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://ms6qk747tr46"]
+
+[ext_resource type="Script" uid="uid://d2mwjppxw2nln" path="res://interface_cast.gd" id="1_kgshq"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_jsyue"]
+
+[node name="InterfaceCast" type="Node2D" unique_id=1338319494]
+script = ExtResource("1_kgshq")
+
+[node name="Main" type="Sprite2D" parent="." unique_id=308830537]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(512.25, 176.25)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="LeftCorner" type="Sprite2D" parent="." unique_id=987811248]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(368.125, 176.125)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="RightCorner" type="Sprite2D" parent="." unique_id=720326272]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(656.25, 176.25)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="LeftHallway" type="Sprite2D" parent="." unique_id=1329110960]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(368.25003, 320.25)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="RightHallway" type="Sprite2D" parent="." unique_id=1611751334]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(656.25, 320.25)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="LeftDoor" type="Sprite2D" parent="." unique_id=471237129]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(368.375, 464.375)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="RightDoor" type="Sprite2D" parent="." unique_id=1963691954]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(656.37494, 464.375)
+scale = Vector2(128.24998, 128.25)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="Me" type="Sprite2D" parent="." unique_id=1568672635]
+modulate = Color(18.892157, 18.892157, 18.892157, 1)
+position = Vector2(512, 464.00003)
+scale = Vector2(72.062485, 72.06244)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="Red" type="Sprite2D" parent="." unique_id=1899593043]
+modulate = Color(18.892157, 0, 0, 1)
+position = Vector2(512, 176)
+scale = Vector2(76.031235, 76.03119)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="MoveTimer" type="Timer" parent="Red" unique_id=315528095]
+wait_time = 10.0
+autostart = true
+
+[node name="KillTimer" type="Timer" parent="Red" unique_id=342092764]
+wait_time = 5.0
+one_shot = true
+
+[node name="Blue" type="Sprite2D" parent="." unique_id=2100001618]
+modulate = Color(0, 4.5246453, 18.892157, 1)
+position = Vector2(512, 176)
+scale = Vector2(54.015606, 54.015575)
+texture = SubResource("PlaceholderTexture2D_jsyue")
+
+[node name="MoveTimer" type="Timer" parent="Blue" unique_id=845587965]
+wait_time = 10.0
+autostart = true
+
+[node name="KillTimer" type="Timer" parent="Blue" unique_id=1274573356]
+wait_time = 5.0
+one_shot = true
