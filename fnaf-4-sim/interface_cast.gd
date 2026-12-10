@@ -23,6 +23,7 @@ enum enemyState { HESITATE, IDLE, READY }
 }
 
 @onready var red: Dictionary = {
+	"name": "Red",
 	"sprite": $Red,
 	"timer": $Red/MoveTimer,
 	"state": enemyState.IDLE,
@@ -32,6 +33,7 @@ enum enemyState { HESITATE, IDLE, READY }
 }
 
 @onready var blue: Dictionary = {
+	"name": "Blue",
 	"sprite": $Blue,
 	"timer": $Blue/MoveTimer,
 	"state": enemyState.IDLE,
@@ -96,7 +98,11 @@ func enemyMove(enemy: Dictionary) -> void:
 	if enemy["room"] != $Main and neighbors.size() > 1:
 		enemy["room"] = neighbors[0] if randf() < 0.10 else neighbors[1]
 	else:
-		enemy["room"] = neighbors.pick_random()
+		if(enemy["name"] == "Red"):
+			enemy["room"] = neighbors[0]
+		if(enemy["name"] == "Blue"):
+			enemy["room"] = neighbors[1]
+		#enemy["room"] = neighbors.pick_random()
 
 	enemy["sprite"].global_position = enemy["room"].global_position
 	
